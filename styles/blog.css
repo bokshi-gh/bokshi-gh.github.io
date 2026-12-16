@@ -16,3 +16,7 @@
   display: none;
   height: fit-content;
 }
+
+.contaioner .wrapper img:first-of-type {
+    margin-bottom: 0.5rem;
+}
